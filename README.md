@@ -1,2 +1,1 @@
-# Factory-operations-guide
-Basic guide for factory operations 
+Szeretet Szűrő Aktiv
